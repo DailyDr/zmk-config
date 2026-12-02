@@ -1,4 +1,4 @@
-if BOARD_LE_OEUF
+if SHIELD_LE_OEUF
 
 config ZMK_KEYBOARD_NAME
     default "L'oeuf"
