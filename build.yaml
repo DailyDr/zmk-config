@@ -21,4 +21,4 @@
 
 include:
   - board: seeeduino_xiao_rp2040
-    shield: L'oeuf
+    shield: le_oeuf
