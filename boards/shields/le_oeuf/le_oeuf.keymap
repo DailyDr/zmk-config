@@ -59,9 +59,9 @@
             bindings = <&kp TAB>;
         };
     };
-};
 
-/ {
+
+
     keymap {
         compatible = "zmk,keymap";
 
