@@ -85,8 +85,8 @@
 
         nav_layer {
             bindings = <
-                      &kp HOME          &kp UP    &kp END        & none     &none                    &none        &none         &kp INS       &none          &kp PG_UP
-                      &kp LEFT          &kp DOWN  &kp RIGHT      & none     &none                    &none        &kp LALT      &kp LCMD      &kp LCTRL      &kp PG_DN
+                      &kp HOME          &kp UP    &kp END        &none     &none                    &none        &none         &kp INS       &none          &kp PG_UP
+                      &kp LEFT          &kp DOWN  &kp RIGHT      &none     &none                    &none        &kp LALT      &kp LCMD      &kp LCTRL      &kp PG_DN
                       &kp INS          &kp DEL    &none         &none       &none                    &none        &none         &none         &none          &none
                                                   &none         &trans      &trans                   &mo 3       &trans       &none
             >;
