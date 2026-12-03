@@ -31,12 +31,12 @@
         };
     };
 
-    &mt {
+    mt {
         flavor = "balanced";
         tapping-term-ms = <200>;
     };
 
-    &lt {
+    lt {
         flavor = "balanced";
         tapping-term-ms = <200>;
     };
